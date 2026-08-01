@@ -1,0 +1,105 @@
+import { motion } from "framer-motion";
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-white text-gray-900">
+
+      {/* Hero */}
+      <section className="min-h-screen flex flex-col justify-center items-center text-center px-6">
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-5xl md:text-7xl font-bold text-blue-600"
+        >
+          Suzuki Rui
+        </motion.h1>
+
+        <p className="mt-4 text-xl">
+          Planning Portfolio
+        </p>
+
+        <p className="mt-6 max-w-xl text-gray-600 leading-relaxed">
+          名古屋学芸大学 映像メディア学科で学びながら、
+          人の心を動かす企画や新しい価値を生み出す仕事を目指しています。
+        </p>
+
+        <button className="mt-10 px-8 py-3 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition">
+          View Portfolio
+        </button>
+      </section>
+
+
+      {/* About */}
+      <section className="py-24 px-6 max-w-4xl mx-auto">
+        <h2 className="text-3xl font-bold text-blue-600">
+          About Me
+        </h2>
+
+        <p className="mt-6 leading-8 text-gray-700">
+          鈴木琉生です。
+          名古屋学芸大学 映像メディア学科に所属しています。
+          映像やメディアについて学び、企画を通して
+          多くの人に価値を届けることに興味があります。
+        </p>
+
+        <p className="mt-4 leading-8 text-gray-700">
+          休日は個人フットサルやサッカーを楽しんでいます。
+          チームで協力する経験を通して、
+          コミュニケーション力や協調性を磨いてきました。
+        </p>
+      </section>
+
+
+      {/* Experience */}
+      <section className="py-24 bg-blue-50 px-6">
+        <div className="max-w-4xl mx-auto">
+
+          <h2 className="text-3xl font-bold text-blue-600">
+            Experience
+          </h2>
+
+          <div className="mt-8 bg-white rounded-2xl p-8 shadow">
+            <h3 className="text-xl font-bold">
+              カードショップ アルバイト
+            </h3>
+
+            <p className="mt-4 text-gray-700 leading-7">
+              接客や商品管理を通じて、
+              お客様のニーズを考える力や
+              周囲と協力して働く大切さを学びました。
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+
+      {/* Contact */}
+      <section className="py-24 px-6 text-center">
+        <h2 className="text-3xl font-bold text-blue-600">
+          Contact
+        </h2>
+
+        <p className="mt-6 text-gray-700">
+          ご連絡はこちらからお願いします。
+        </p>
+
+        <div className="mt-6">
+          <a
+            href="#"
+            className="text-blue-600 underline"
+          >
+            Email
+          </a>
+        </div>
+      </section>
+
+
+      <footer className="py-8 text-center text-gray-500">
+        © 2026 Suzuki Rui
+      </footer>
+
+    </main>
+  );
+}
